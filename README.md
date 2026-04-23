@@ -1,6 +1,6 @@
 # Проект: Интеллектуальный анализ страховых данных: прогноз выплат в Streamlit-приложении
 
-Видео-демонстрация: `https://drive.google.com/file/d/1lhtgb_hPYEHgFig05rQHf9bZdB_2ZgfT/view?usp=sharing`
+Видео-демонстрация: `https://drive.google.com/file/d/1XLH2T2yI2o9148XRlecy6vPROH2qlPC_/view?usp=drive_link`
 
 ## Описание проекта
 Цель проекта — разработать модель машинного обучения для предсказания
